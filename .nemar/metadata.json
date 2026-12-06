@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Boi Mai Quach": {
+      "orcid": "0000-0002-5912-6703"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/RKQBU",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03915-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001342",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001342",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "DERCo: A Dataset for Human Behaviour in Reading Comprehension Using EEG",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "9.61 GB (222 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "DERCo is an EEG dataset of human reading comprehension in which 22 native English-speaking adults silently read five Grimms' Fairy Tales. Stories were shown with rapid serial visual presentation, either single-word or triple-word with a flanker. Recordings are 33-channel, 1,000 Hz, word-locked epochs aligned to photodiode-detected word onset, totaling 110 runs and about 65,000 word trials. This BIDS version converts the raw epoched recordings to de-identified BrainVision format.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier using 32 active 10-20 scalp electrodes plus a horizontal EOG channel at 1,000 Hz. Participants silently read five fairy tales under RSVP (200 ms word, 300 ms blank). Articles 1-3 used single-word presentation and articles 4-5 used triple-word presentation with an X-masked upcoming word. Data were band-pass filtered at 0.1-45 Hz and epoched from -0.2 to +1.0 s around photodiode-detected word onset.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "reading comprehension"
+    },
+    {
+      "term": "rapid serial visual presentation"
+    },
+    {
+      "term": "naturalistic language"
+    },
+    {
+      "term": "word-locked epochs"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "8b77de0616957470115994467f6f0810728d7eca816caf2f99b9b834b07cc20e"
+}
