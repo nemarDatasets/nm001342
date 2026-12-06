@@ -1,0 +1,30 @@
+{
+  "Name": "DERCo: A Dataset for Human Behaviour in Reading Comprehension Using EEG",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Boi Mai Quach"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The study was approved by the Dublin City University Research Ethics Committee (Reference: DCUREC/2023/085) for both experiments. Participants’ responses were de-identified i.e. each individual data was represented by a unique random ID with no recording of name. They also provided permission for their data to be shared as a part of informed consent process."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/rkqbu/",
+      "DOI": "10.17605/OSF.IO/RKQBU",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-024-03915-8"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework MNE FIF to BrainVision BIDS-EEG converter",
+      "Description": "Converted all 110 EEG_data/raw/*/article_0..4/raw_epoch.fif files from OSF 10.17605/OSF.IO/RKQBU into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG with photodiode word-onset events and stripped acquisition dates."
+    }
+  ]
+}

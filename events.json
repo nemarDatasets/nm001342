@@ -1,0 +1,27 @@
+{
+  "onset": {
+    "Description": "Photodiode-aligned word stimulus onset in seconds within the concatenated [-0.2, +1.0] s epochs",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "On-screen RSVP word display duration in seconds (200 ms word followed by 300 ms blank screen)",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Word stimulus onset in integer EEG samples (0-indexed at 1000 Hz)",
+    "LongName": "Event sample"
+  },
+  "word_index": {
+    "Description": "1-based sequential word position within the Grimms' Fairy Tale story"
+  },
+  "trial_type": {
+    "Description": "Reading stimulus presentation condition triggered by the occluded top-right screen photodiode",
+    "Levels": {
+      "word_onset_rsvp": "Word onset during classic single-word Rapid Serial Visual Presentation (Articles 1-3)",
+      "word_onset_rsvp_flanker": "Target word onset during triple-word RSVP-with-flanker presentation with X-masked upcoming word (Articles 4-5)"
+    },
+    "LongName": "Event category"
+  }
+}

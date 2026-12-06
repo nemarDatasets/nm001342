@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG curation of DERCo (OSF 10.17605/OSF.IO/RKQBU: 22 participants, 110 runs of 1000 Hz 32-ch BrainProducts actiCHamp + HEOG word-epoched EEG across 5 Grimms' Fairy Tales, converted from MNE raw_epoch.fif to de-identified IEEE_FLOAT_32 BrainVision).

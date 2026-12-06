@@ -1,0 +1,33 @@
+{
+  "TaskName": "article1",
+  "TaskDescription": "Silent reading comprehension of Grimms' Fairy Tale 'The Mouse, the Bird, and the Sausage' via classic word-by-word Rapid Serial Visual Presentation (RSVP; 200 ms word + 300 ms blank) followed by multiple-choice comprehension questions (Quach, Scientific Data 2024).",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "actiCHamp",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "internal amplifier virtual ground",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "LowpassFilter": {
+      "CutoffHz": 500.0,
+      "FilterType": "IIR"
+    }
+  },
+  "SoftwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 0.1,
+      "HighCutoffHz": 45.0,
+      "FilterType": "FIR Hamming window (applied prior to word-onset [-0.2, 1.0] s epoch extraction; prior to CAR/FASTER/ICA/Autoreject)"
+    }
+  },
+  "RecordingType": "epoched",
+  "EpochLength": 1.201,
+  "RecordingDuration": 677.364,
+  "InstitutionName": "School of Computing, Dublin City University"
+}

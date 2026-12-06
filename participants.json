@@ -1,0 +1,11 @@
+{
+  "native_language": {
+    "Description": "Self-reported native language of the participant (all 22 recruited participants were adult native English speakers)"
+  },
+  "vision": {
+    "Description": "Visual acuity screening status",
+    "Levels": {
+      "normal_or_corrected": "Normal or corrected-to-normal vision"
+    }
+  }
+}
