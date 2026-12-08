@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001342-blue)](https://doi.org/10.82901/nemar.nm001342)
+
 # DERCo: A Dataset for Human Behaviour in Reading Comprehension Using EEG
 
 ## Overview
