@@ -26,5 +26,6 @@
       "Name": "nemar-digestion-framework MNE FIF to BrainVision BIDS-EEG converter",
       "Description": "Converted all 110 EEG_data/raw/*/article_0..4/raw_epoch.fif files from OSF 10.17605/OSF.IO/RKQBU into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG with photodiode word-onset events and stripped acquisition dates."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001342"
 }
